@@ -1,6 +1,6 @@
 // Greeting.jsx
-const Greeting = () => {
-  return <h1>Hello, World!</h1>;
+const Greeting = ({ name }) => {
+  return <h1>Hello, {name}!</h1>;
 };
 
 export default Greeting;
